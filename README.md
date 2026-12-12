@@ -8,9 +8,16 @@ A software engineering laboratory portfolio from the American University of Shar
 
 | Lab | Implementation | Engineering focus |
 | --- | --- | --- |
-| [03](Lab-03/) | Coffee ordering and character modeling | Arrays, ArrayList, classes, inheritance, abstraction, polymorphism and requirements |
+| [02](Lab-02/) | Introduction to Eclipse and Java | Console programs, Scanner, variables, conditions and loops |
+| [03](Lab-03/) | Java and requirements | Arrays, collections, object-oriented modeling and requirements |
+| [04](Lab-04/) | Arduino and LilyPad | Sensors, actuators, digital and analog interfaces |
+| [05](Lab-05/) | Use cases and Java hierarchies | UML, inheritance and capability interfaces |
+| [06](Lab-06/) | XBee and accelerometer | ZigBee, ADC acquisition and wireless telemetry |
+| [07](Lab-07/) | Java classes and data streams | Buffered file I/O and typed binary persistence |
+| [08](Lab-08/) | XBee Java communication | jSSC serial integration and binary status encoding |
 | [09](Lab-09/) | Concurrent vault simulation | Runnable, threads, synchronization and shared state |
-| [10](Lab-10/) | Observer and Strategy patterns | Interfaces, event notifications, composition and runtime behavior selection |
+| [10](Lab-10/) | Observer and Strategy patterns | Interfaces, event notifications and runtime behavior selection |
+| [11](Lab-11/) | Software testing | Equivalence classes, boundary analysis, coverage and V-model |
 
 ## Object-oriented architecture
 
@@ -97,13 +104,30 @@ classDiagram
     Humor <|.. SelfDeprecationHumor
 ```
 
+## Embedded systems and wireless integration
+
+```mermaid
+flowchart LR
+    S[Analog sensors] --> A[LilyPad Arduino]
+    A --> X[XBee end device]
+    X -->|ZigBee| C[XBee coordinator]
+    C --> J[Java desktop application]
+    J --> U[Console and diagnostics]
+```
+
+The hardware laboratories cover sensor acquisition, digital I/O, servo control, wireless serial communication and compact status messages. Java applications connect the embedded system to desktop software through serial communication.
+
+## Data persistence and software quality
+
+The file I/O laboratory explores buffered streams and typed serialization. The testing laboratory applies equivalence partitioning and boundary value analysis to software behavior, linking requirements to systematic verification.
+
 ## Requirements engineering
 
 The laboratory work distinguishes functional requirements (what a system must do) from non-functional requirements (how well it must operate). Case studies cover fitness tracking and healthcare appointment systems, including usability, security, reliability, interoperability and scalability.
 
 ## Running the Java examples
 
-Use a JDK and compile from the repository root. Each laboratory page provides its own commands. Eclipse users can create a Java project and import the corresponding source directory while retaining package names.
+Use a JDK and compile from the repository root. The Java source examples are organized by lab and package. Compile each independent example separately; selected laboratory pages provide execution commands. Eclipse users can create a Java project and import the corresponding source directory while retaining package names.
 
 ## Featured hardware-software project
 
@@ -111,4 +135,4 @@ Use a JDK and compile from the repository root. Each laboratory page provides it
 
 ## Academic context
 
-Rouda Alawadhi — Computer Engineering, American University of Sharjah. The laboratory reports were submitted jointly with Haleema Saud. The repository presents selected implementations and original explanatory diagrams; source transcriptions have not been independently recompiled. Original assessment sheets and student IDs are kept private.
+Rouda Alawadhi — Computer Engineering, American University of Sharjah. The laboratory reports were submitted jointly with Haleema Saud. The repository covers all ten reports in the supplied archive (Labs 02–11) through technical summaries, original explanatory diagrams and selected source implementations. Source transcriptions have not been independently recompiled. Lab 05 classes were consolidated into one Java file for convenient compilation. Original assessment sheets and student IDs are kept private.
