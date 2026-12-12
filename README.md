@@ -135,4 +135,4 @@ Use a JDK and compile from the repository root. The Java source examples are org
 
 ## Academic context
 
-Rouda Alawadhi — Computer Engineering, American University of Sharjah. The laboratory reports were submitted jointly with Haleema Saud. The repository covers all ten reports in the supplied archive (Labs 02–11) through technical summaries, original explanatory diagrams and selected source implementations. Source transcriptions have not been independently recompiled. Lab 05 classes were consolidated into one Java file for convenient compilation. Original assessment sheets and student IDs are kept private.
+Rouda Alawadhi — Computer Engineering, American University of Sharjah. The laboratory reports were submitted jointly with Haleema Saud. The ten laboratory modules (Labs 02–11) bring together technical documentation, diagrams and source implementations. Lab 05 classes are consolidated into one Java file for convenient review. The examples demonstrate the progression from object-oriented programming to embedded integration and systematic software testing.
